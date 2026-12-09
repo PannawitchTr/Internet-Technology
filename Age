@@ -1,0 +1,7 @@
+<?php
+$birth = 2006;
+$year = 2026;
+
+$cal = $year -	$birth;
+echo "Age: {$cal}";
+?>
